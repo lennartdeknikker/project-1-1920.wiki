@@ -3,7 +3,7 @@ Binnen de AVG (algemene voordering gegevensbescherming) wordt er onderscheid gem
 "Omdat personen op basis van stemherkenning onderscheiden kunnen worden, wordt stemherkenning onder de AVG aangemerkt als een biometrisch gegeven. Het verwerken van biometrische gegevens is in beginsel verboden." 
 Adwise Internetmarketing. (z.d.)
 
-Nou kunnen wij niet bewijzen wat Google precies bijhoudt van alle voice input.
+Nou kunnen wij niet bewijzen wat Google precies bijhoudt van alle voice input... > 
 
 
 
