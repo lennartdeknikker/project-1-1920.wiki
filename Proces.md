@@ -30,7 +30,7 @@ Wij slaan persoonlijk niets op aan data. We nemen alleen bepaalde input van de u
 Maar als het gesprek is afgelopen wordt er niets opgeslagen door onszelf. En de variabelen "bestaan" dan ook niet meer. Die leven alleen tijdens één sessie, één gesprek / flow. 
 
 ### Maar wat gebruikt Google aan data? Dialogflow? Firebase?
-Echter kunnen wij niet bewijzen wat Google precies bijhoudt van alle voice input. We hebben wel geleerd dat Google beschikt over een enorme NLP
+Echter kunnen wij niet bewijzen wat Google precies bijhoudt van alle voice input. We hebben wel geleerd dat Google beschikt over een enorme NLP (natural language processing)
 
 Adwise Internetmarketing. (z.d.). Voice Assistant in privacy perspectief. Geraadpleegd op 4 maart 2020, van 
 
