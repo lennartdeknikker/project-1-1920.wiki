@@ -9,7 +9,7 @@ Trainingphrases zijn bepaalde zinnen waarin een woord voorkomt met een bepaalde 
 Samenwerken binnen de UI kan lastig zijn. Het is één grote SPA (Single-page-app). We zijn daar tijdens de minor natuurlijk ook heel veel mee bezig en hebben nu ook gelijk gezien dat een SPA problemen kan veroorzaken als je met meerdere personen tegelijk binnen Dialogflow werkt.
 
 #### Condities
-
+Conditionele logica was best een uitdaging. Met conditionele logica bedoelen bijv. een actie uitvoeren op basis van de gebruiker zijn of haar input.
 
 
 #### Taal
