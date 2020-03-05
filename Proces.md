@@ -9,8 +9,14 @@ Trainingphrases zijn bepaalde zinnen waarin een woord voorkomt met een bepaalde 
 Samenwerken binnen de UI kan lastig zijn. Het is één grote SPA (Single-page-app). We zijn daar tijdens de minor natuurlijk ook heel veel mee bezig en hebben nu ook gelijk gezien dat een SPA problemen kan veroorzaken als je met meerdere personen tegelijk binnen Dialogflow werkt.
 
 #### Condities
+
+
+
 #### Taal
-De taal van het Google account waarmee wordt ingelogd.
+De taal van het Google account waarmee wordt ingelogd bepaald ook
+
+#### Fallback loops
+Als een intent niet de juiste input ontvangt, kun je gebruik maken van een fallback intent. Binnen de fallback zou je bijv. de gebruiker een hint kunnen geven, de vraag opnieuw kunnen stellen of de "fout" op een andere manier af kunnen vangen.
 
 ## Privacy
 Binnen de AVG (algemene voordering gegevensbescherming) wordt er onderscheid gemaakt tussen spraakherkenning en stemherkenning. Stemherkenning wordt toegepast door bv. Siri van Apple. 
