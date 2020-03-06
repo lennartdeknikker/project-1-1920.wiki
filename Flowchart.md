@@ -1,0 +1,1 @@
+![flowchart image](https://github.com/lennartdeknikker/project-1-1920/blob/master/wiki-resources/flow.png)
