@@ -17,7 +17,7 @@ Uiteindelijk hebben we het toch voor elkaar gekregen om het stukje conditionele 
 
 
 #### Taal
-De taal van het Google account waarmee wordt ingelogd bepaald ook
+De taal van het Google account waarmee wordt ingelogd bepaald ook de taal van jouw Google Assistant. Maar dat betekent ook dat Google wordt getraint in de taal / klanken waarmee je de agent opvoed. En dat betekent dat de agent ook getraint moet worden met bijvoorbeeld niet veel voorkomende namen in Nederland. Anders herkent Google het niet of verkeerd. 
 
 #### Fallback loops
 Als een intent niet de juiste input ontvangt, kun je gebruik maken van een fallback intent. Binnen de fallback zou je bijv. de gebruiker een hint kunnen geven, de vraag opnieuw kunnen stellen of de "fout" op een andere manier af kunnen vangen.
@@ -34,7 +34,12 @@ Wij slaan persoonlijk niets op aan data. We nemen alleen bepaalde input van de u
 Maar als het gesprek is afgelopen wordt er niets opgeslagen door onszelf. En de variabelen "bestaan" dan ook niet meer. Die leven alleen tijdens één sessie, één gesprek / flow. 
 
 ### Maar wat gebruikt Google aan data? Dialogflow? Firebase?
-Echter kunnen wij niet bewijzen wat Google precies bijhoudt van alle voice input. We hebben wel geleerd dat Google beschikt over een enorme NLP (natural language processing)
+Echter kunnen wij niet bewijzen wat Google precies bijhoudt van alle voice input. We hebben wel geleerd dat Google beschikt over een enorme NLP (natural language processing). Google is en blijft een grote partij en we hebben wel ervaren hoe eng slim de technologie kan zijn. Wij hebben nog een oog voor privacy en ethiek. Maar je kunt ook heel immorele dingen doen met deze technologie. 
+
+Er zijn de laatste tijd veel ontwikkelingen op het gebied van privacy bij grote multinationals. Zo proberen zij privacy beter te waarborgen en beter inzichtelijk te maken wat voor data er wordt gebruikt, hoe lang dit wordt vastgehouden, etc. Maar is het genoeg? En gaat dat daadwerkelijk om alle data? 
+
+## Tot slot 
+We willen vooral onze project groep meegeven dat voice een krachtige manier is om interactieve toepassingen te maken. Maar blijf wel altijd kritisch kijken naar de data van jouw 
 
 Adwise Internetmarketing. (z.d.). Voice Assistant in privacy perspectief. Geraadpleegd op 4 maart 2020, van 
 
