@@ -39,7 +39,7 @@ Echter kunnen wij niet bewijzen wat Google precies bijhoudt van alle voice input
 Er zijn de laatste tijd veel ontwikkelingen op het gebied van privacy bij grote multinationals. Zo proberen zij privacy beter te waarborgen en beter inzichtelijk te maken wat voor data er wordt gebruikt, hoe lang dit wordt vastgehouden, etc. Maar is het genoeg? En gaat dat daadwerkelijk om alle data? 
 
 ## Tot slot 
-We willen vooral onze project groep meegeven dat voice een krachtige manier is om interactieve toepassingen te maken. Maar blijf wel altijd kritisch kijken naar de data van jouw 
+We willen vooral onze project groep meegeven dat voice een krachtige manier is om interactieve toepassingen te maken. Maar blijf wel altijd kritisch kijken naar de data van jullie gebruikers. Wat jullie ermee doen, wat gebeurt er met de data onder water aan de technische kant waar je misschien geen zicht op hebt. Het is ook aan jullie de taak om de eindgebruiker te beschermen. Zij hebben er weinig tot geen weet van deze materie. Wij hebben als ontwerpers en developers een belangrijke en invloedrijke rol. Gebruik die ten goede. 
 
 Adwise Internetmarketing. (z.d.). Voice Assistant in privacy perspectief. Geraadpleegd op 4 maart 2020, van 
 
