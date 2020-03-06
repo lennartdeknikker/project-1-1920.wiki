@@ -4,12 +4,16 @@
 
 Bij Google Voice Assistant kun je een project / action aanmaken. Binnen die actions kun je intents aanmaken. Een intent kun je eigenlijk zien als een actie die iets uitvoert op het moment dat er iets specifieks gezegd wordt of als er iets gezegd wordt wat Google herkent d.m.v. training phrases die jij handmatig toe kunt voegen.
 
-Trainingphrases zijn bepaalde zinnen waarin een woord voorkomt met een bepaalde betekenis. Je wilt dat Google door trainingphrases begrijpt wat voor betekenis dat woord heeft zodat Google dit woord kan extraher
+Trainingphrases zijn bepaalde zinnen waarin een woord voorkomt met een bepaalde betekenis. Je wilt dat Google door trainingphrases begrijpt wat voor betekenis dat woord heeft zodat Google dit woord kan extraheren. 
 
 Samenwerken binnen de UI kan lastig zijn. Het is één grote SPA (Single-page-app). We zijn daar tijdens de minor natuurlijk ook heel veel mee bezig en hebben nu ook gelijk gezien dat een SPA problemen kan veroorzaken als je met meerdere personen tegelijk binnen Dialogflow werkt.
 
 #### Condities
-Conditionele logica was best een uitdaging. Met conditionele logica bedoelen bijv. een actie uitvoeren op basis van de gebruiker zijn of haar input.
+Conditionele logica was best een uitdaging. Met conditionele logica bedoelen bijv. een actie uitvoeren op basis van de gebruiker zijn of haar input. De flow van het verhaal liep een tijd lang goed. Totdat er wordt gevraagd om een bepaald cijfer. Als het antwoord hoger of lager dan dat cijfer zou zijn moest de Assistant op basis daarvan antwoord geven. We dachten een tijd dat we dan toch niet onder de webhooks uit zouden komen. Dus toen zijn we daar nog een flinke tijd mee bezig geweest.
+
+Maar dat voor nu ook niet het gewenste resultaat.
+
+Uiteindelijk hebben we het toch voor elkaar gekregen om het stukje conditionele logica te verplaatsen naar de UI.
 
 
 #### Taal
